@@ -2,6 +2,8 @@
 
 macOS 27.2 running on a Kaby Lake mini PC, with **Metal 3 reported** for the Intel HD 630.
 
+![HP ProDesk 400 G3 Mini running macOS 27.2](LiberatorHPProdesk.png)
+
 ## Tested setup
 
 | Item | Value |
@@ -43,6 +45,7 @@ Stay in Tahoe, with the macOS 27 volumes mounted.
 git clone https://github.com/neriiel/uhdguide.git
 cd uhdguide
 ```
+![Path](Path.png)
 
 Build the dylib from source instead of using the prebuilt one:
 
@@ -64,6 +67,7 @@ GG=/Library/NullMoth/v3-kit/driver_apple/ggmacho
 sudo bash scripts/02-install-onequeue.sh --check --ggmacho "$GG"
 sudo bash scripts/02-install-onequeue.sh --apply --ggmacho "$GG"
 ```
+![Terminal Command](Command.png)
 
 The last command should end with `DONE`.
 
@@ -78,6 +82,8 @@ Notes:
 ```bash
 otool -L backups/kbl-onequeue/AppleIntelKBLGraphicsMTLDriver.pre-onequeue | grep onequeue
 ```
+
+![Otool](otool.png)
 
 No output means the backup is the original driver. If it prints a line, the backup is already patched, and you need to rerun Liberator's driver step to get the original back.
 
