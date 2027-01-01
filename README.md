@@ -11,11 +11,14 @@ macOS 27.2 running on a Kaby Lake mini PC, with **Metal 3 reported** for the Int
 | Machine | HP ProDesk 400 G3 Mini |
 | GPU | Intel HD Graphics 630 (`8086:5912`) |
 | RAM | 16 GB |
+| Storage | 256GB nvme |
 | Host OS | macOS 26 Tahoe (OpenCore) |
 | Target OS | macOS 27.2 Golden Gate (`26B123`) |
 | Installer | NullMoth Liberator, Beta 12 |
 | GPU fix | [neriiel/uhdguide](https://github.com/neriiel/uhdguide) |
 | Display | 1920x1080 over DisplayPort |
+
+Youtube Guide: https://youtu.be/nG_T-gWWeTc
 
 System Information on macOS 27.2 shows: Metal 3, 1536 MB VRAM, device ID `0x5912`. The GPU name appears as "Apple M2 Ultra". That is only the label; the hardware is the HD 630.
 
@@ -41,11 +44,15 @@ From Tahoe, use the Liberator app (Beta 12) to install macOS 27 to its own volum
 
 Stay in Tahoe, with the macOS 27 volumes mounted.
 
+You can use git or download the zip from the neriiel/uhdguide repo
+
 ```bash
 git clone https://github.com/neriiel/uhdguide.git
 cd uhdguide
 ```
 ![Path](Path.png)
+
+Open the Terminal and go into the extracted directory
 
 Build the dylib from source instead of using the prebuilt one:
 
