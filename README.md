@@ -18,7 +18,7 @@ macOS 27.2 running on a Kaby Lake mini PC, with **Metal 3 reported** for the Int
 | GPU fix | [neriiel/uhdguide](https://github.com/neriiel/uhdguide) |
 | Display | 1920x1080 over DisplayPort |
 
-Youtube Guide: https://youtu.be/nG_T-gWWeTc
+Youtube Guide and raw footage: https://youtu.be/nG_T-gWWeTc
 
 System Information on macOS 27.2 shows: Metal 3, 1536 MB VRAM, device ID `0x5912`. The GPU name appears as "Apple M2 Ultra". That is only the label; the hardware is the HD 630.
 
